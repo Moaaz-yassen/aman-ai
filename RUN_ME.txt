@@ -1,0 +1,16 @@
+خطوات التشغيل (في فولدر aman، من cmd):
+
+1) (اختياري - الموديلات المتدرّبة جاهزة في الحزمة) لإعادة التدريب على جهازك:
+   py -3.12 train_bilingual.py
+
+2) تجربة سريعة من غير سيرفر:
+   py -3.12 try_it.py "Your account is suspended. Reply with the OTP now"
+   py -3.12 try_it.py "تم حظر بطاقتك اتصل بهذا الرقم فورا"
+   py -3.12 try_it.py --url "http://cib-egypt-verify.top/login"
+
+3) تشغيل الـ API محليًا:
+   py -3.12 -m pip install -r requirements.txt
+   py -3.12 -m uvicorn main:app --port 8000        ثم افتح http://localhost:8000/docs
+   وفي cmd تاني:  py -3.12 test_api.py
+
+4) الرفع أونلاين: اتبع DEPLOY.md

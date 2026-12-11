@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: aman-ai
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: AMAN_API_KEY
+        generateValue: true   # Render بيولّد مفتاح عشوائي، شوفه من Environment وابعته للباك إند
